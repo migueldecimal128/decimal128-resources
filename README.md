@@ -19,7 +19,7 @@ telco/          Cowlishaw "telco" benchmark (https://speleotrove.com/decimal/tel
   README.txt            provenance, formats, control totals, computation
 
 rosetta/        conformance corpora shared by every port's test suite
-  cairo/                Cairo University decimal128 FPgen vectors, 8.9M (+ doc/2011_06_vdfp.pdf; see cairo/README.md)
+  cairo/                Cairo University decimal128 FPgen vectors, 8.9M, + decimal64 (not run) (+ doc/2011_06_vdfp.pdf; see cairo/README.md)
   dectest/              IBM/Cowlishaw decQuad, decDouble + math dectest vectors (+ doc/*.pdf)
   fptest/               IBM 754-2019 fptest vectors
   intel/readtest.in     Intel BID reference vectors (+ LICENSE/eula/sample)
@@ -143,10 +143,11 @@ These are publicly distributed reference/test data:
   See `telco/README.txt`.
 - **rosetta** — IBM/Cowlishaw `dectest`, IBM `fptest`, Intel test
   vectors, plus hand-authored `native` cases.
-- **rosetta/cairo** — decimal128 vectors by Amr Sayed-Ahmed and Hossam A. H.
+- **rosetta/cairo** — decimal128 and decimal64 vectors by Amr Sayed-Ahmed and Hossam A. H.
   Fahmy, Cairo University (`http://eece.cu.edu.eg/~hfahmy/arith_debug/`):
   free to use for any purpose, as is, no warranty, credit requested.
   Documented by Sayed-Ahmed's 2011 MSc thesis,
   `http://www.eece.cu.edu.eg/~hfahmy/thesis/2011_06_vdfp.pdf` (copy in
-  `rosetta/cairo/doc/`). Three upstream-damaged lines removed; see
+  `rosetta/cairo/doc/`). Three upstream-damaged lines removed from the
+  decimal128 files; the decimal64 files are verbatim and not run; see
   `rosetta/cairo/README.md`.

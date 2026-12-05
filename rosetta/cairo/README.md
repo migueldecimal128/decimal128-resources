@@ -1,4 +1,4 @@
-# Cairo University decimal128 test vectors
+# Cairo University decimal128 and decimal64 test vectors
 
 Decimal floating-point verification vectors by **Amr Sayed-Ahmed** and
 **Hossam A. H. Fahmy**, Cairo University, from Fahmy's "Arithmetic operations
@@ -41,15 +41,39 @@ here; the file names already begin with the set name.
 | `2011_04_d128_sqrt` (`V`) | 12 | 199,024 |
 | **total** | **110** | **8,945,188** |
 
-`md5sum/` holds the six upstream `.md5sum` files verbatim (their paths carry
-the zip's subdirectory, `<set>/<file>`).
+The seven decimal64 sets, downloaded 2026-12-05 and checked the same way, are
+stored byte-identical to upstream. `cairo.map` scopes every port to `d128`
+lines, so no port runs them.
+
+| Set | Files | `d64` lines |
+|---|---:|---:|
+| `2010_07_d64_add` (`+` `-`) | 15 | 136,340 |
+| `2010_07_d64_mul` (`*`) | 12 | 96,845 |
+| `2010_07_d64_fma` (`*+` `*-`) | 22 | 425,597 |
+| `2011_02_d64_fma` (`*+` `*-`) | 25 | 502,066 |
+| `2011_03_d64_div` (`/`) | 14 | 146,148 |
+| `2011_10_d64_div` (`/`) | 17 | 798,816 |
+| `2011_03_d64_sqrt` (`V`) | 13 | 57,833 |
+| **total** | **118** | **2,163,645** |
+
+They are not cleaned up as the decimal128 files are (see Corrections). The
+2010_07_d64_add and 2010_07_d64_mul files use CRLF line endings, and
+`2010_07_d64_add_cancel1.txt` also has a bare CR. 19 lines are fragments of
+lines broken in the source and do not begin with `d64` (16 in 2010_07_d64_add,
+1 in 2010_07_d64_fma, 2 in 2011_02_d64_fma); 10 lines are blank. A runner skips
+every line that does not begin with the scoped format.
+
+`md5sum/` holds the thirteen upstream `.md5sum` files verbatim (their paths
+carry the zip's subdirectory, `<set>/<file>`).
 
 ## Format
 
 IBM FPgen syntax, the same family as `../fptest/` (thesis Appendix A); one
-vector per line, LF, no header:
+vector per line, LF (except the decimal64 files named above), no header:
 
     d128<op> <rounding> <operand>... -> <result> [<flags>]
+
+The decimal64 files use the same syntax with `d64` in place of `d128`.
 
 - op: `+` `-` `*` `/` `*+` (fused a·b + c) `*-` (fused a·b − c) `V` (square root)
 - rounding: `=0` ties-to-even, `h>` ties-to-away, `>` toward +∞, `<` toward −∞,
@@ -89,4 +113,5 @@ published md5, so the damage is in the source, not in transfer.
 - `2011_04_d128_sqrt_type1.txt`, line 726: `d128V =0 -> Q i`, a square root
   with no operand. Deleted.
 
-The other 108 files are byte-identical to upstream.
+The other 108 decimal128 files and all 118 decimal64 files are byte-identical
+to upstream.
