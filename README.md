@@ -20,7 +20,7 @@ telco/          Cowlishaw "telco" benchmark (https://speleotrove.com/decimal/tel
 
 rosetta/        conformance corpora shared by every port's test suite
   cairo/                Cairo University decimal128 FPgen vectors, 8.9M (+ doc/2011_06_vdfp.pdf; see cairo/README.md)
-  dectest/              IBM/Cowlishaw decQuad + math dectest vectors (+ doc/*.pdf)
+  dectest/              IBM/Cowlishaw decQuad, decDouble + math dectest vectors (+ doc/*.pdf)
   fptest/               IBM 754-2019 fptest vectors
   intel/readtest.in     Intel BID reference vectors (+ LICENSE/eula/sample)
   native/               hand-authored decimal128 cases (strict: 0 skips)
@@ -57,8 +57,13 @@ text_bid_dpd/   text <-> BID/DPD interchange vectors
   text_bid128_dpd128_error.csv.txt         parse-direction rejects, each with its status token
 ```
 
-The `dectest/exp`, `ln`, and `log10` files use LF (the rest of the corpus is
-already LF); all other corpora are stored verbatim.
+The `dectest/*.decTest` files are byte-identical to those in
+`speleotrove.com/decimal/dectest.zip` (version 2.62, CRLF line endings). Of
+its dq* (decQuad) and dd* (decDouble) files, the and, or, xor, invert, rotate
+and nextToward files are not included. The dd* files are decimal64 tests
+(`precision: 16`): `dectest.map` scopes every port to precision 34, so they
+yield no cases. `_754_2019.dectest` is hand-written. All other corpora are
+stored verbatim.
 
 Reference outputs use CRLF line endings, matching the benchmark programs'
 `"\r\n"` writes; correctness is byte-for-byte against the `*.expected` files.
