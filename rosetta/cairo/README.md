@@ -57,11 +57,15 @@ lines, so no port runs them.
 | **total** | **118** | **2,163,645** |
 
 They are not cleaned up as the decimal128 files are (see Corrections). The
-2010_07_d64_add and 2010_07_d64_mul files use CRLF line endings, and
-`2010_07_d64_add_cancel1.txt` also has a bare CR. 19 lines are fragments of
-lines broken in the source and do not begin with `d64` (16 in 2010_07_d64_add,
-1 in 2010_07_d64_fma, 2 in 2011_02_d64_fma); 10 lines are blank. A runner skips
-every line that does not begin with the scoped format.
+2010_07_d64_add and 2010_07_d64_mul files use CRLF line endings. 19 lines
+have lost their beginning (the operation, the rounding code and part of the
+first operand) and do not begin with `d64` (16 in 2010_07_d64_add, 1 in
+2010_07_d64_fma, 2 in 2011_02_d64_fma); the line before each is intact. 10
+lines are blank. A runner skips every line that does not begin with the
+scoped format. One vector has a wrong expected result:
+`2010_07_d64_fma_type3.txt` line 37946, a fused multiply-add rounded toward
+positive whose correct result is -5064047626621544E356, not the file's
+-4131706727960463E341.
 
 `md5sum/` holds the thirteen upstream `.md5sum` files verbatim (their paths
 carry the zip's subdirectory, `<set>/<file>`).
