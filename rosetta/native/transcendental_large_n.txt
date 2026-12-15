@@ -3,8 +3,9 @@
 // gen-rosetta (seed 29). Native dialect: <op> <MODE> <args> -> <result> [flags]. Flags
 // (xuo): x inexact, u underflow, o overflow. Results are the correctly rounded decimal128
 // value from Python decimal (exp(n·log1p(ε)) at 130 and 260 digits, which must agree), not
-// from a port; an exact result takes the exponent nearest its preferred one, and a zero
-// compound result the exponent ⌊|n|·min(0, Q(x))⌋ (compoundZeroResult).
+// from a port; an exact result takes the exponent nearest its preferred one (for compound,
+// ⌊n × min(0, Q(x))⌋, IEEE 754-2019 §9.2.2), and an inexact result, zero included, the least
+// possible exponent (§5.2): an underflow to zero is 0E-6176 (compoundZeroResult).
 // Bases: |x| − 1 from 10^-5 to 10^-34 (pown, 35% negative), x down to 10^-6176 (compound,
 // the tiny rule), over/underflow edges at |z| ≈ 6,140–6,180, |ε| at 10^-5, the near-1
 // family (bases a few ulps from 1; compound with n·x on the grid), and the |x| = 1 / 10,
@@ -6363,11 +6364,11 @@ d128_pown_ctx TIES_TO_AWAY -0.9999999999999999999999999999999999 -92233720368547
 d128_pown_ctx TOWARD_ZERO -0.9999999999999999999999999999999999 -9223372036854775808 -> 1.000000000000000922337203685478006 x
 d128_pown_ctx TOWARD_POSITIVE -0.9999999999999999999999999999999999 -9223372036854775808 -> 1.000000000000000922337203685478007 x
 d128_pown_ctx TOWARD_NEGATIVE -0.9999999999999999999999999999999999 -9223372036854775808 -> 1.000000000000000922337203685478006 x
-d128_compound_ctx TIES_TO_EVEN 5 -9223372036854775808 -> 0 xu
-d128_compound_ctx TIES_TO_AWAY 5 -9223372036854775808 -> 0 xu
-d128_compound_ctx TOWARD_ZERO 5 -9223372036854775808 -> 0 xu
+d128_compound_ctx TIES_TO_EVEN 5 -9223372036854775808 -> 0E-6176 xu
+d128_compound_ctx TIES_TO_AWAY 5 -9223372036854775808 -> 0E-6176 xu
+d128_compound_ctx TOWARD_ZERO 5 -9223372036854775808 -> 0E-6176 xu
 d128_compound_ctx TOWARD_POSITIVE 5 -9223372036854775808 -> 1E-6176 xu
-d128_compound_ctx TOWARD_NEGATIVE 5 -9223372036854775808 -> 0 xu
+d128_compound_ctx TOWARD_NEGATIVE 5 -9223372036854775808 -> 0E-6176 xu
 d128_compound_ctx TIES_TO_EVEN 0.5 -9223372036854775808 -> 0E-6176 xu
 d128_compound_ctx TIES_TO_AWAY 0.5 -9223372036854775808 -> 0E-6176 xu
 d128_compound_ctx TOWARD_ZERO 0.5 -9223372036854775808 -> 0E-6176 xu
@@ -6603,11 +6604,11 @@ d128_pown_ctx TIES_TO_AWAY -0.9999999999999999999999999999999999 -2147483649 -> 
 d128_pown_ctx TOWARD_ZERO -0.9999999999999999999999999999999999 -2147483649 -> -1.000000000000000000000000214748364 x
 d128_pown_ctx TOWARD_POSITIVE -0.9999999999999999999999999999999999 -2147483649 -> -1.000000000000000000000000214748364 x
 d128_pown_ctx TOWARD_NEGATIVE -0.9999999999999999999999999999999999 -2147483649 -> -1.000000000000000000000000214748365 x
-d128_compound_ctx TIES_TO_EVEN 5 -2147483649 -> 0 xu
-d128_compound_ctx TIES_TO_AWAY 5 -2147483649 -> 0 xu
-d128_compound_ctx TOWARD_ZERO 5 -2147483649 -> 0 xu
+d128_compound_ctx TIES_TO_EVEN 5 -2147483649 -> 0E-6176 xu
+d128_compound_ctx TIES_TO_AWAY 5 -2147483649 -> 0E-6176 xu
+d128_compound_ctx TOWARD_ZERO 5 -2147483649 -> 0E-6176 xu
 d128_compound_ctx TOWARD_POSITIVE 5 -2147483649 -> 1E-6176 xu
-d128_compound_ctx TOWARD_NEGATIVE 5 -2147483649 -> 0 xu
+d128_compound_ctx TOWARD_NEGATIVE 5 -2147483649 -> 0E-6176 xu
 d128_compound_ctx TIES_TO_EVEN 0.5 -2147483649 -> 0E-6176 xu
 d128_compound_ctx TIES_TO_AWAY 0.5 -2147483649 -> 0E-6176 xu
 d128_compound_ctx TOWARD_ZERO 0.5 -2147483649 -> 0E-6176 xu
