@@ -30,8 +30,7 @@ add     0       2000    1       4b1f0c2e8a6d3f17
 
 ## Generator
 
-SplitMix64, the generator every port's `TestU320` already uses. Unsigned 64-bit
-arithmetic, wrapping:
+SplitMix64. Unsigned 64-bit arithmetic, wrapping:
 
 ```
 next():
