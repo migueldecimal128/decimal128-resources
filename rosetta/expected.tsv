@@ -357,6 +357,7 @@ c	core	native	sub1.txt	101	0
 c	core	native	subtract.txt	24	0
 c	core	native	totalorder.txt	73	0
 c	core	native	transcendental_compound.txt	1379	0
+c	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 c	core	native	transcendental_expm1.txt	19327	0
 c	core	native	transcendental_logexp.txt	44	0
 c	core	native	transcendental_logp1.txt	21290	0
@@ -718,6 +719,7 @@ c	wrapper	native	sub1.txt	101	0
 c	wrapper	native	subtract.txt	24	0
 c	wrapper	native	totalorder.txt	73	0
 c	wrapper	native	transcendental_compound.txt	1379	0
+c	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 c	wrapper	native	transcendental_expm1.txt	19327	0
 c	wrapper	native	transcendental_logexp.txt	44	0
 c	wrapper	native	transcendental_logp1.txt	21290	0
@@ -1079,6 +1081,7 @@ csharp	core	native	sub1.txt	101	0
 csharp	core	native	subtract.txt	24	0
 csharp	core	native	totalorder.txt	73	0
 csharp	core	native	transcendental_compound.txt	1379	0
+csharp	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 csharp	core	native	transcendental_expm1.txt	19327	0
 csharp	core	native	transcendental_logexp.txt	44	0
 csharp	core	native	transcendental_logp1.txt	21290	0
@@ -1440,6 +1443,7 @@ csharp	wrapper	native	sub1.txt	101	0
 csharp	wrapper	native	subtract.txt	24	0
 csharp	wrapper	native	totalorder.txt	73	0
 csharp	wrapper	native	transcendental_compound.txt	1379	0
+csharp	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 csharp	wrapper	native	transcendental_expm1.txt	19327	0
 csharp	wrapper	native	transcendental_logexp.txt	44	0
 csharp	wrapper	native	transcendental_logp1.txt	21290	0
@@ -1801,6 +1805,7 @@ csharp-bid	core	native	sub1.txt	101	0
 csharp-bid	core	native	subtract.txt	24	0
 csharp-bid	core	native	totalorder.txt	73	0
 csharp-bid	core	native	transcendental_compound.txt	1379	0
+csharp-bid	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 csharp-bid	core	native	transcendental_expm1.txt	19327	0
 csharp-bid	core	native	transcendental_logexp.txt	44	0
 csharp-bid	core	native	transcendental_logp1.txt	21290	0
@@ -2162,6 +2167,7 @@ csharp-bid	wrapper	native	sub1.txt	101	0
 csharp-bid	wrapper	native	subtract.txt	24	0
 csharp-bid	wrapper	native	totalorder.txt	73	0
 csharp-bid	wrapper	native	transcendental_compound.txt	1379	0
+csharp-bid	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 csharp-bid	wrapper	native	transcendental_expm1.txt	19327	0
 csharp-bid	wrapper	native	transcendental_logexp.txt	44	0
 csharp-bid	wrapper	native	transcendental_logp1.txt	21290	0
@@ -2523,6 +2529,7 @@ go	core	native	sub1.txt	101	0
 go	core	native	subtract.txt	24	0
 go	core	native	totalorder.txt	73	0
 go	core	native	transcendental_compound.txt	1379	0
+go	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 go	core	native	transcendental_expm1.txt	19327	0
 go	core	native	transcendental_large_n.txt	7664	0
 go	core	native	transcendental_logexp.txt	44	0
@@ -2885,6 +2892,7 @@ go	wrapper	native	sub1.txt	101	0
 go	wrapper	native	subtract.txt	24	0
 go	wrapper	native	totalorder.txt	73	0
 go	wrapper	native	transcendental_compound.txt	1379	0
+go	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 go	wrapper	native	transcendental_expm1.txt	19327	0
 go	wrapper	native	transcendental_large_n.txt	7664	0
 go	wrapper	native	transcendental_logexp.txt	44	0
@@ -3247,6 +3255,7 @@ java	core	native	sub1.txt	101	0
 java	core	native	subtract.txt	24	0
 java	core	native	totalorder.txt	73	0
 java	core	native	transcendental_compound.txt	1379	0
+java	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 java	core	native	transcendental_expm1.txt	19327	0
 java	core	native	transcendental_logexp.txt	44	0
 java	core	native	transcendental_logp1.txt	21290	0
@@ -3608,6 +3617,7 @@ java	wrapper	native	sub1.txt	101	0
 java	wrapper	native	subtract.txt	24	0
 java	wrapper	native	totalorder.txt	73	0
 java	wrapper	native	transcendental_compound.txt	1379	0
+java	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 java	wrapper	native	transcendental_expm1.txt	19327	0
 java	wrapper	native	transcendental_logexp.txt	44	0
 java	wrapper	native	transcendental_logp1.txt	21290	0
@@ -3969,6 +3979,7 @@ kotlin	core	native	sub1.txt	101	0
 kotlin	core	native	subtract.txt	24	0
 kotlin	core	native	totalorder.txt	73	0
 kotlin	core	native	transcendental_compound.txt	1379	0
+kotlin	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 kotlin	core	native	transcendental_expm1.txt	19327	0
 kotlin	core	native	transcendental_logexp.txt	44	0
 kotlin	core	native	transcendental_logp1.txt	21290	0
@@ -4330,6 +4341,7 @@ kotlin	wrapper	native	sub1.txt	101	0
 kotlin	wrapper	native	subtract.txt	24	0
 kotlin	wrapper	native	totalorder.txt	73	0
 kotlin	wrapper	native	transcendental_compound.txt	1379	0
+kotlin	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 kotlin	wrapper	native	transcendental_expm1.txt	19327	0
 kotlin	wrapper	native	transcendental_logexp.txt	44	0
 kotlin	wrapper	native	transcendental_logp1.txt	21290	0
@@ -4691,6 +4703,7 @@ python	wrapper	native	sub1.txt	101	0
 python	wrapper	native	subtract.txt	24	0
 python	wrapper	native	totalorder.txt	73	0
 python	wrapper	native	transcendental_compound.txt	1379	0
+python	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 python	wrapper	native	transcendental_expm1.txt	19327	0
 python	wrapper	native	transcendental_logexp.txt	44	0
 python	wrapper	native	transcendental_logp1.txt	21290	0
@@ -5052,6 +5065,7 @@ rust	core	native	sub1.txt	101	0
 rust	core	native	subtract.txt	24	0
 rust	core	native	totalorder.txt	73	0
 rust	core	native	transcendental_compound.txt	1379	0
+rust	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 rust	core	native	transcendental_expm1.txt	19327	0
 rust	core	native	transcendental_large_n.txt	7664	0
 rust	core	native	transcendental_logexp.txt	44	0
@@ -5414,6 +5428,7 @@ rust	wrapper	native	sub1.txt	101	0
 rust	wrapper	native	subtract.txt	24	0
 rust	wrapper	native	totalorder.txt	73	0
 rust	wrapper	native	transcendental_compound.txt	1379	0
+rust	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 rust	wrapper	native	transcendental_expm1.txt	19327	0
 rust	wrapper	native	transcendental_large_n.txt	7664	0
 rust	wrapper	native	transcendental_logexp.txt	44	0
@@ -5776,6 +5791,7 @@ swift	core	native	sub1.txt	101	0
 swift	core	native	subtract.txt	24	0
 swift	core	native	totalorder.txt	73	0
 swift	core	native	transcendental_compound.txt	1379	0
+swift	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 swift	core	native	transcendental_expm1.txt	19327	0
 swift	core	native	transcendental_large_n.txt	7664	0
 swift	core	native	transcendental_logexp.txt	44	0
@@ -6138,6 +6154,7 @@ swift	wrapper	native	sub1.txt	101	0
 swift	wrapper	native	subtract.txt	24	0
 swift	wrapper	native	totalorder.txt	73	0
 swift	wrapper	native	transcendental_compound.txt	1379	0
+swift	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 swift	wrapper	native	transcendental_expm1.txt	19327	0
 swift	wrapper	native	transcendental_large_n.txt	7664	0
 swift	wrapper	native	transcendental_logexp.txt	44	0
@@ -6500,6 +6517,7 @@ zig	core	native	sub1.txt	101	0
 zig	core	native	subtract.txt	24	0
 zig	core	native	totalorder.txt	73	0
 zig	core	native	transcendental_compound.txt	1379	0
+zig	core	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 zig	core	native	transcendental_expm1.txt	19327	0
 zig	core	native	transcendental_large_n.txt	7664	0
 zig	core	native	transcendental_logexp.txt	44	0
@@ -6862,6 +6880,7 @@ zig	wrapper	native	sub1.txt	101	0
 zig	wrapper	native	subtract.txt	24	0
 zig	wrapper	native	totalorder.txt	73	0
 zig	wrapper	native	transcendental_compound.txt	1379	0
+zig	wrapper	native	transcendental_exp2_log2_hypot_rsqrt_powr.txt	13095	0
 zig	wrapper	native	transcendental_expm1.txt	19327	0
 zig	wrapper	native	transcendental_large_n.txt	7664	0
 zig	wrapper	native	transcendental_logexp.txt	44	0

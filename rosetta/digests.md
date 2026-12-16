@@ -87,8 +87,8 @@ integer():
 
 | arity | ops | call |
 |---|---|---|
-| unary | sqrt, exp, exp10, expm1, exp10m1, ln, lnp1, log10, log10p1, log2p1 | `op(x, mode, ctx)` |
-| binary | add, subtract, multiply, divide, pow, quantize | `op(x, y, mode, ctx)` |
+| unary | sqrt, rsqrt, exp, exp2, exp10, expm1, exp2m1, exp10m1, ln, log2, lnp1, log10, log10p1, log2p1 | `op(x, mode, ctx)` |
+| binary | add, subtract, multiply, divide, pow, powr, hypot, quantize | `op(x, y, mode, ctx)` |
 | ternary | fma | `op(x, y, z, mode, ctx)` |
 | integer | compound, pown, rootn | `op(x, n, mode, ctx)` |
 

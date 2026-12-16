@@ -37,6 +37,7 @@ sub1.txt
 subtract.txt
 totalorder.txt
 transcendental_compound.txt
+transcendental_exp2_log2_hypot_rsqrt_powr.txt
 transcendental_expm1.txt
 transcendental_large_n.txt
 transcendental_logexp.txt
