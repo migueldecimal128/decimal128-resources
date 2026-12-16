@@ -37,7 +37,7 @@ include	divide	d128_divide_ctx
 include	divideint	d128_divideInteger_ctx
 include	exp	d128_exp_ctx
 include	fma	d128_fma_ctx
-include	ln	d128_ln_ctx
+include	ln	d128_log_ctx
 include	log10	d128_log10_ctx
 include	logb	d128_logB_ctxnull
 include	max	d128_maximumNumber_ctx

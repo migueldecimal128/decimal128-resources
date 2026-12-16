@@ -25,7 +25,7 @@ MODES = {"TIES_TO_EVEN": ROUND_HALF_EVEN, "TIES_TO_AWAY": ROUND_HALF_UP, "TOWARD
          "TOWARD_POSITIVE": ROUND_CEILING, "TOWARD_NEGATIVE": ROUND_FLOOR}
 BIG = dict(Emax=999999999, Emin=-999999999, traps=[])
 NATIVE = {"exp2": "d128_exp2_ctx", "exp2m1": "d128_exp2m1_ctx", "log2": "d128_log2_ctx",
-          "rsqrt": "d128_rsqrt_ctx", "hypot": "d128_hypot_ctx", "powr": "d128_powr_ctx"}
+          "rsqrt": "d128_rSqrt_ctx", "hypot": "d128_hypot_ctx", "powr": "d128_powr_ctx"}
 QMIN, QMAX = -6176, 6111
 D = Decimal
 

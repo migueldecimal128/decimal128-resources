@@ -41,9 +41,9 @@ include	bid128_ldexp	d128_scaleB_ctxnull
 include	bid128_llquantexp	d128_quantexp
 include	bid128_llrint	d128_toInt64SignalInexact_ctx
 include	bid128_llround	d128_to_int64_rninta
-include	bid128_log	d128_ln_ctx
+include	bid128_log	d128_log_ctx
 include	bid128_log10	d128_log10_ctx
-include	bid128_log1p	d128_lnp1_ctx
+include	bid128_log1p	d128_logp1_ctx
 include	bid128_logb	d128_logB_ctxnull
 include	bid128_lrint	d128_toInt64SignalInexact_ctx
 include	bid128_lround	d128_to_int64_rninta

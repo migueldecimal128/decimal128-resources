@@ -288,13 +288,13 @@ KNOWN_D48_GAP = {
     ("d128_exp_ctx", ("2.4E-26",)),
     ("d128_exp_ctx", ("77902E-32",)),
     ("d128_exp_ctx", ("9E-25",)),
-    ("d128_ln_ctx", ("0.9999999999999999999999991",)),
-    ("d128_ln_ctx", ("0.99999999999999999999999987",)),
-    ("d128_ln_ctx", ("0.99999999999999999999999998",)),
-    ("d128_ln_ctx", ("0.9999999999999999999999999997",)),
-    ("d128_ln_ctx", ("0.9999999999999999999999999999956",)),
-    ("d128_ln_ctx", ("1.000000000000000000000000000000001",)),
-    ("d128_ln_ctx", ("1.00000000000000000000000001",)),
+    ("d128_log_ctx", ("0.9999999999999999999999991",)),
+    ("d128_log_ctx", ("0.99999999999999999999999987",)),
+    ("d128_log_ctx", ("0.99999999999999999999999998",)),
+    ("d128_log_ctx", ("0.9999999999999999999999999997",)),
+    ("d128_log_ctx", ("0.9999999999999999999999999999956",)),
+    ("d128_log_ctx", ("1.000000000000000000000000000000001",)),
+    ("d128_log_ctx", ("1.00000000000000000000000001",)),
     ("d128_pown_ctx", ("0.9999999999999999999999999", "3",)),
     ("d128_pown_ctx", ("0.9999999999999999999999999951674648", "37",)),
     ("d128_pown_ctx", ("0.9999999999999999999999999998319670", "1731",)),
@@ -326,7 +326,7 @@ def transcendental_family():
         cases.append(("d128_exp_ctx", [v]))
     for v in ["2", "3", "10", "0.5", "1E-6176", "9.999999999999999999999999999999999E+6144",
               "1.000000000000000000000000000000001", "0.9999999999999999999999999999999999"]:
-        cases.append(("d128_ln_ctx", [v]))
+        cases.append(("d128_log_ctx", [v]))
         cases.append(("d128_log10_ctx", [v]))
     for _ in range(40):
         n = rng.randrange(1, 35)
@@ -335,7 +335,7 @@ def transcendental_family():
     for _ in range(40):
         n = rng.randrange(1, 35)
         v = f"{rng.randrange(10 ** (n - 1), 10 ** n)}E{rng.randrange(-60, 60):+d}"
-        cases.append(("d128_ln_ctx", [v]))
+        cases.append(("d128_log_ctx", [v]))
         cases.append(("d128_log10_ctx", [v]))
     return cases
 
@@ -352,7 +352,7 @@ DIRECT = {
 REROUNDED = {
     "d128_sqrt_ctx": lambda c, a: c.sqrt(a),
     "d128_exp_ctx": lambda c, a: c.exp(a),
-    "d128_ln_ctx": lambda c, a: c.ln(a),
+    "d128_log_ctx": lambda c, a: c.ln(a),
     "d128_log10_ctx": lambda c, a: c.log10(a),
 }
 
@@ -439,7 +439,7 @@ def tr_value(op, a):
         return c.exp(x)
     if op == "d128_exp10_ctx":
         return c.exp(c.multiply(x, ln10()))
-    if op == "d128_ln_ctx":
+    if op == "d128_log_ctx":
         return c.ln(x)
     if op == "d128_log10_ctx":
         return c.log10(x)
@@ -447,7 +447,7 @@ def tr_value(op, a):
         return expm1_hi(x)
     if op == "d128_exp10m1_ctx":
         return expm1_hi(c.multiply(x, ln10()))
-    if op == "d128_lnp1_ctx":
+    if op == "d128_logp1_ctx":
         return lnp1_hi(x)
     if op == "d128_log2p1_ctx":
         return c.divide(lnp1_hi(x), c.ln(Decimal(2)))
