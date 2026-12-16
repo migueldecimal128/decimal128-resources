@@ -12,7 +12,7 @@ All files are LF. Generators are in `decimal128-workorder/d48-prototype/`.
 |---|---|---|---|
 | `ops.txt` | 22,505 | D48 arithmetic, `op a b [c] -> r`: add, sub, mul, sqr, div, sqrt, fma, rta, rtn, cmp, tol; 48-digit results from Python decimal at prec 48 (seed 48) | `gen_d48_vectors.py` |
 | `transc_truth.txt` | 1,989 | `fn x [y] -> v`: exp, exp10, ln, log10, pow true values at 130 digits (seed 6), for measuring the D48 kernels' error bounds | `gen_transc_vectors.py` |
-| `bench_pool.txt` | 512 | the transcendental benchmark pools: 64 inputs per op (exp, exp10, ln, log10, pow, pown_pos, pown_neg, compound), taken from the 14k sweep; run ties-to-even | `widesweep.py gen-bench-pool` |
+| `bench_pool.txt` | 512 | the transcendental benchmark pools: 64 inputs per op (exp, exp10, log, log10, pow, pown_pos, pown_neg, compound, logp1, log2p1, log10p1, expm1, exp10m1; keys follow IEEE 754-2019 Table 9.1), taken from the 14k sweep; run ties-to-even | `widesweep.py gen-bench-pool` |
 
 Each file's first line is a `#` comment naming its generator and seed. Values are
 written `coefficient E exponent` (`ops.txt`, `transc_truth.txt`) or as plain
