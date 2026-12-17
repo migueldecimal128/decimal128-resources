@@ -19,6 +19,8 @@
 =pow-short-result	pow: Intel's expected value has 20 digits, not 34 (pow(-0.875, -3))
 =pow-zero-cohort	pow: a zero power from a non-canonical (zero) x and y = 1.0: Intel gives exponent 0; we keep pown's / the GDAS preferred exponent y·Q(x)
 =pow-malformed	pow: a one-operand line (Intel readtest.c splits by token count); not a valid pow case
+=hypot-zero-exponent	hypot: x is a zero (non-canonical, so zero) with an exponent below y's: Intel keeps Q(y); IEEE 754-2019 9.2.2 says Q(hypot(x, y)) is min(Q(x), Q(y))
+=hypot-flags	hypot: Intel marks an inexact result exact (flag 00): hypot(1, 0.0333...3), whose square is not 1 + y^2
 
 attr	longint32	bid128_lrint,bid128_lround	longintsize=32
 line	fma-qnan	bid128_fma 0 [7f06536efdedf3ef,a00d0c0a84122060] [0008101000000000,8c6de2c3707e636c] [fd1f7eefdffff377,023b4c28d1de82a0] [fc000000000000000000000000000000] 01
@@ -73,3 +75,10 @@ line	pow-zero-cohort	bid128_pow 0 [69dbb75d7734cd9e1234567890123456] [303e000000
 line	pow-zero-cohort	bid128_pow 0 [e003b75d7734cd9e1234567890123456] [303e000000000000000000000000000a] [b0400000000000000000000000000000] 00
 line	pow-zero-cohort	bid128_pow 0 [e9dbb75d7734cd9e1234567890123456] [303e000000000000000000000000000a] [b0400000000000000000000000000000] 00
 line	pow-malformed	bid128_pow 0 [7c00314dc6448d9338c15b0a00000000] [7c000000000000000000000000000000] 00
+line	hypot-zero-exponent	bid128_hypot 0 [0001ed09bead87c0378d8e64ffffffff] [303e000000000000000000000000000a] [303e000000000000000000000000000a] 00
+line	hypot-zero-exponent	bid128_hypot 0 [6003b75d7734cd9e1234567890123456] [303e000000000000000000000000000a] [303e000000000000000000000000000a] 00
+line	hypot-zero-exponent	bid128_hypot 0 [69dbb75d7734cd9e1234567890123456] [303e000000000000000000000000000a] [303e000000000000000000000000000a] 00
+line	hypot-zero-exponent	bid128_hypot 0 [e003b75d7734cd9e1234567890123456] [303e000000000000000000000000000a] [303e000000000000000000000000000a] 00
+line	hypot-zero-exponent	bid128_hypot 0 [e003b75d7734cd9e1234567890123456] [69dbb75d7734cd9e1234567890123456] [276e0000000000000000000000000000] 00
+line	hypot-zero-exponent	bid128_hypot 0 [e9dbb75d7734cd9e1234567890123456] [303e000000000000000000000000000a] [303e000000000000000000000000000a] 00
+line	hypot-flags	bid128_hypot 0 [30400000000000000000000000000001] [2ffaa45894e4829567d9da2155555555] [2ffe3154c8ddc1df9f4a1982fe002b81] 00

@@ -321,7 +321,7 @@ c	core	fptest	Decimal-Rounding.fptest	196	0
 c	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 c	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 c	core	fptest	Decimal-Underflow.fptest	1160	0
-c	core	intel	readtest.in	28149	3274
+c	core	intel	readtest.in	28537	3281
 c	core	native	add.txt	22	0
 c	core	native	add1.txt	118	0
 c	core	native	compare.txt	56	0
@@ -683,7 +683,7 @@ c	wrapper	fptest	Decimal-Rounding.fptest	196	0
 c	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 c	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 c	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-c	wrapper	intel	readtest.in	28149	3274
+c	wrapper	intel	readtest.in	28537	3281
 c	wrapper	native	add.txt	22	0
 c	wrapper	native	add1.txt	118	0
 c	wrapper	native	compare.txt	56	0
@@ -1045,7 +1045,7 @@ csharp	core	fptest	Decimal-Rounding.fptest	196	0
 csharp	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 csharp	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 csharp	core	fptest	Decimal-Underflow.fptest	1160	0
-csharp	core	intel	readtest.in	28149	3274
+csharp	core	intel	readtest.in	28537	3281
 csharp	core	native	add.txt	22	0
 csharp	core	native	add1.txt	118	0
 csharp	core	native	compare.txt	56	0
@@ -1407,7 +1407,7 @@ csharp	wrapper	fptest	Decimal-Rounding.fptest	196	0
 csharp	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 csharp	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 csharp	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-csharp	wrapper	intel	readtest.in	28149	3274
+csharp	wrapper	intel	readtest.in	28537	3281
 csharp	wrapper	native	add.txt	22	0
 csharp	wrapper	native	add1.txt	118	0
 csharp	wrapper	native	compare.txt	56	0
@@ -1769,7 +1769,7 @@ csharp-bid	core	fptest	Decimal-Rounding.fptest	196	0
 csharp-bid	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 csharp-bid	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 csharp-bid	core	fptest	Decimal-Underflow.fptest	1160	0
-csharp-bid	core	intel	readtest.in	28149	3274
+csharp-bid	core	intel	readtest.in	28537	3281
 csharp-bid	core	native	add.txt	22	0
 csharp-bid	core	native	add1.txt	118	0
 csharp-bid	core	native	compare.txt	56	0
@@ -2131,7 +2131,7 @@ csharp-bid	wrapper	fptest	Decimal-Rounding.fptest	196	0
 csharp-bid	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 csharp-bid	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 csharp-bid	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-csharp-bid	wrapper	intel	readtest.in	28149	3274
+csharp-bid	wrapper	intel	readtest.in	28537	3281
 csharp-bid	wrapper	native	add.txt	22	0
 csharp-bid	wrapper	native	add1.txt	118	0
 csharp-bid	wrapper	native	compare.txt	56	0
@@ -2493,7 +2493,7 @@ go	core	fptest	Decimal-Rounding.fptest	196	0
 go	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 go	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 go	core	fptest	Decimal-Underflow.fptest	1160	0
-go	core	intel	readtest.in	28149	3274
+go	core	intel	readtest.in	28537	3281
 go	core	native	add.txt	22	0
 go	core	native	add1.txt	118	0
 go	core	native	compare.txt	56	0
@@ -2856,7 +2856,7 @@ go	wrapper	fptest	Decimal-Rounding.fptest	196	0
 go	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 go	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 go	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-go	wrapper	intel	readtest.in	28149	3274
+go	wrapper	intel	readtest.in	28537	3281
 go	wrapper	native	add.txt	22	0
 go	wrapper	native	add1.txt	118	0
 go	wrapper	native	compare.txt	56	0
@@ -3219,7 +3219,7 @@ java	core	fptest	Decimal-Rounding.fptest	196	0
 java	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 java	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 java	core	fptest	Decimal-Underflow.fptest	1160	0
-java	core	intel	readtest.in	28149	3274
+java	core	intel	readtest.in	28537	3281
 java	core	native	add.txt	22	0
 java	core	native	add1.txt	118	0
 java	core	native	compare.txt	56	0
@@ -3581,7 +3581,7 @@ java	wrapper	fptest	Decimal-Rounding.fptest	196	0
 java	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 java	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 java	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-java	wrapper	intel	readtest.in	22425	3274
+java	wrapper	intel	readtest.in	22813	3281
 java	wrapper	native	add.txt	22	0
 java	wrapper	native	add1.txt	118	0
 java	wrapper	native	compare.txt	56	0
@@ -3943,7 +3943,7 @@ kotlin	core	fptest	Decimal-Rounding.fptest	196	0
 kotlin	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 kotlin	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 kotlin	core	fptest	Decimal-Underflow.fptest	1160	0
-kotlin	core	intel	readtest.in	28149	3274
+kotlin	core	intel	readtest.in	28537	3281
 kotlin	core	native	add.txt	22	0
 kotlin	core	native	add1.txt	118	0
 kotlin	core	native	compare.txt	56	0
@@ -4305,7 +4305,7 @@ kotlin	wrapper	fptest	Decimal-Rounding.fptest	196	0
 kotlin	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 kotlin	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 kotlin	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-kotlin	wrapper	intel	readtest.in	28149	3274
+kotlin	wrapper	intel	readtest.in	28537	3281
 kotlin	wrapper	native	add.txt	22	0
 kotlin	wrapper	native	add1.txt	118	0
 kotlin	wrapper	native	compare.txt	56	0
@@ -4667,7 +4667,7 @@ python	wrapper	fptest	Decimal-Rounding.fptest	196	0
 python	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 python	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 python	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-python	wrapper	intel	readtest.in	28149	3274
+python	wrapper	intel	readtest.in	28537	3281
 python	wrapper	native	add.txt	22	0
 python	wrapper	native	add1.txt	118	0
 python	wrapper	native	compare.txt	56	0
@@ -5029,7 +5029,7 @@ rust	core	fptest	Decimal-Rounding.fptest	196	0
 rust	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 rust	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 rust	core	fptest	Decimal-Underflow.fptest	1160	0
-rust	core	intel	readtest.in	28149	3274
+rust	core	intel	readtest.in	28537	3281
 rust	core	native	add.txt	22	0
 rust	core	native	add1.txt	118	0
 rust	core	native	compare.txt	56	0
@@ -5392,7 +5392,7 @@ rust	wrapper	fptest	Decimal-Rounding.fptest	196	0
 rust	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 rust	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 rust	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-rust	wrapper	intel	readtest.in	28149	3274
+rust	wrapper	intel	readtest.in	28537	3281
 rust	wrapper	native	add.txt	22	0
 rust	wrapper	native	add1.txt	118	0
 rust	wrapper	native	compare.txt	56	0
@@ -5755,7 +5755,7 @@ swift	core	fptest	Decimal-Rounding.fptest	196	0
 swift	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 swift	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 swift	core	fptest	Decimal-Underflow.fptest	1160	0
-swift	core	intel	readtest.in	28149	3274
+swift	core	intel	readtest.in	28537	3281
 swift	core	native	add.txt	22	0
 swift	core	native	add1.txt	118	0
 swift	core	native	compare.txt	56	0
@@ -6118,7 +6118,7 @@ swift	wrapper	fptest	Decimal-Rounding.fptest	196	0
 swift	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 swift	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 swift	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-swift	wrapper	intel	readtest.in	28149	3274
+swift	wrapper	intel	readtest.in	28537	3281
 swift	wrapper	native	add.txt	22	0
 swift	wrapper	native	add1.txt	118	0
 swift	wrapper	native	compare.txt	56	0
@@ -6481,7 +6481,7 @@ zig	core	fptest	Decimal-Rounding.fptest	196	0
 zig	core	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 zig	core	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 zig	core	fptest	Decimal-Underflow.fptest	1160	0
-zig	core	intel	readtest.in	28149	3274
+zig	core	intel	readtest.in	28537	3281
 zig	core	native	add.txt	22	0
 zig	core	native	add1.txt	118	0
 zig	core	native	compare.txt	56	0
@@ -6844,7 +6844,7 @@ zig	wrapper	fptest	Decimal-Rounding.fptest	196	0
 zig	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Input.fptest	4624	0
 zig	wrapper	fptest	Decimal-Trailing-And-Leading-Zeros-Result.fptest	1890	0
 zig	wrapper	fptest	Decimal-Underflow.fptest	1160	0
-zig	wrapper	intel	readtest.in	28149	3274
+zig	wrapper	intel	readtest.in	28537	3281
 zig	wrapper	native	add.txt	22	0
 zig	wrapper	native	add1.txt	118	0
 zig	wrapper	native	compare.txt	56	0

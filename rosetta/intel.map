@@ -126,15 +126,15 @@ exclude	bid128_cos	trig/inverse-trig — not required by IEEE 754-2019 decimal
 exclude	bid128_cosh	trig/inverse-trig — not required by IEEE 754-2019 decimal
 exclude	bid128_erf	not an IEEE 754-2019 operation
 exclude	bid128_erfc	not an IEEE 754-2019 operation
-exclude	bid128_exp2	IEEE 754-2019 §9.2 recommended operation, not implemented
+include	bid128_exp2	d128_exp2_ctx
 exclude	bid128_fdim	C99 <math.h> helper with no IEEE 754 counterpart in the core
 exclude	bid128_frexp	C99 <math.h> helper with no IEEE 754 counterpart in the core (two results)
-exclude	bid128_hypot	IEEE 754-2019 §9.2 recommended operation, not implemented
+include	bid128_hypot	d128_hypot_ctx
 exclude	bid128_ilogb	integer-result logB — not implemented; bid128_logb covers the value
 exclude	bid128_inf	special-value constructor — out of scope (library builds these directly)
 exclude	bid128_isCanonical	isCanonical over a UBD value is always true (754-conformant: UBD admits only canonical representations). Intel tests BID-encoding canonicality, which is normalized away at decode per 754-2019 — not a property of a decoded value, so not expressible through d128_isCanonical (which is correctly a `{ true }` stub).
 exclude	bid128_lgamma	not an IEEE 754-2019 operation
-exclude	bid128_log2	IEEE 754-2019 §9.2 recommended operation, not implemented (log2p1 is)
+include	bid128_log2	d128_log2_ctx
 exclude	bid128_modf	C99 <math.h> helper with no IEEE 754 counterpart in the core (two results)
 exclude	bid128_nan	special-value constructor — out of scope (library builds these directly)
 exclude	bid128_nextafter	nextafter/nexttoward — declined (not in IEEE 754-2019; see decision log)
