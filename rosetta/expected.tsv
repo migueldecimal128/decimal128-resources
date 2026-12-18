@@ -330,6 +330,7 @@ c	core	native	divide.txt	146	0
 c	core	native	fits.txt	33	0
 c	core	native	fma.txt	26	0
 c	core	native	fma2.txt	45	0
+c	core	native	formatintellibbid.txt	60	0
 c	core	native	formatstyle.txt	188	0
 c	core	native	from_bid64.txt	152	0
 c	core	native	from_dpd64.txt	10	0
@@ -692,6 +693,7 @@ c	wrapper	native	divide.txt	146	0
 c	wrapper	native	fits.txt	33	0
 c	wrapper	native	fma.txt	26	0
 c	wrapper	native	fma2.txt	45	0
+c	wrapper	native	formatintellibbid.txt	60	0
 c	wrapper	native	formatstyle.txt	188	0
 c	wrapper	native	from_bid64.txt	152	0
 c	wrapper	native	from_dpd64.txt	10	0
@@ -1054,6 +1056,7 @@ csharp	core	native	divide.txt	146	0
 csharp	core	native	fits.txt	33	0
 csharp	core	native	fma.txt	26	0
 csharp	core	native	fma2.txt	45	0
+csharp	core	native	formatintellibbid.txt	60	0
 csharp	core	native	formatstyle.txt	188	0
 csharp	core	native	from_bid64.txt	152	0
 csharp	core	native	from_dpd64.txt	10	0
@@ -1416,6 +1419,7 @@ csharp	wrapper	native	divide.txt	146	0
 csharp	wrapper	native	fits.txt	33	0
 csharp	wrapper	native	fma.txt	26	0
 csharp	wrapper	native	fma2.txt	45	0
+csharp	wrapper	native	formatintellibbid.txt	60	0
 csharp	wrapper	native	formatstyle.txt	188	0
 csharp	wrapper	native	from_bid64.txt	152	0
 csharp	wrapper	native	from_dpd64.txt	10	0
@@ -1778,6 +1782,7 @@ csharp-bid	core	native	divide.txt	146	0
 csharp-bid	core	native	fits.txt	33	0
 csharp-bid	core	native	fma.txt	26	0
 csharp-bid	core	native	fma2.txt	45	0
+csharp-bid	core	native	formatintellibbid.txt	60	0
 csharp-bid	core	native	formatstyle.txt	188	0
 csharp-bid	core	native	from_bid64.txt	152	0
 csharp-bid	core	native	from_dpd64.txt	10	0
@@ -2140,6 +2145,7 @@ csharp-bid	wrapper	native	divide.txt	146	0
 csharp-bid	wrapper	native	fits.txt	33	0
 csharp-bid	wrapper	native	fma.txt	26	0
 csharp-bid	wrapper	native	fma2.txt	45	0
+csharp-bid	wrapper	native	formatintellibbid.txt	60	0
 csharp-bid	wrapper	native	formatstyle.txt	188	0
 csharp-bid	wrapper	native	from_bid64.txt	152	0
 csharp-bid	wrapper	native	from_dpd64.txt	10	0
@@ -2502,6 +2508,7 @@ go	core	native	divide.txt	146	0
 go	core	native	fits.txt	33	0
 go	core	native	fma.txt	26	0
 go	core	native	fma2.txt	45	0
+go	core	native	formatintellibbid.txt	60	0
 go	core	native	formatstyle.txt	188	0
 go	core	native	from_bid64.txt	152	0
 go	core	native	from_dpd64.txt	10	0
@@ -2865,6 +2872,7 @@ go	wrapper	native	divide.txt	146	0
 go	wrapper	native	fits.txt	33	0
 go	wrapper	native	fma.txt	26	0
 go	wrapper	native	fma2.txt	45	0
+go	wrapper	native	formatintellibbid.txt	60	0
 go	wrapper	native	formatstyle.txt	188	0
 go	wrapper	native	from_bid64.txt	152	0
 go	wrapper	native	from_dpd64.txt	10	0
@@ -3228,6 +3236,7 @@ java	core	native	divide.txt	146	0
 java	core	native	fits.txt	33	0
 java	core	native	fma.txt	26	0
 java	core	native	fma2.txt	45	0
+java	core	native	formatintellibbid.txt	60	0
 java	core	native	formatstyle.txt	188	0
 java	core	native	from_bid64.txt	152	0
 java	core	native	from_dpd64.txt	10	0
@@ -3590,6 +3599,7 @@ java	wrapper	native	divide.txt	146	0
 java	wrapper	native	fits.txt	18	0
 java	wrapper	native	fma.txt	26	0
 java	wrapper	native	fma2.txt	45	0
+java	wrapper	native	formatintellibbid.txt	60	0
 java	wrapper	native	formatstyle.txt	188	0
 java	wrapper	native	from_bid64.txt	152	0
 java	wrapper	native	from_dpd64.txt	10	0
@@ -3952,6 +3962,7 @@ kotlin	core	native	divide.txt	146	0
 kotlin	core	native	fits.txt	33	0
 kotlin	core	native	fma.txt	26	0
 kotlin	core	native	fma2.txt	45	0
+kotlin	core	native	formatintellibbid.txt	60	0
 kotlin	core	native	formatstyle.txt	188	0
 kotlin	core	native	from_bid64.txt	152	0
 kotlin	core	native	from_dpd64.txt	10	0
@@ -4314,6 +4325,7 @@ kotlin	wrapper	native	divide.txt	146	0
 kotlin	wrapper	native	fits.txt	33	0
 kotlin	wrapper	native	fma.txt	26	0
 kotlin	wrapper	native	fma2.txt	45	0
+kotlin	wrapper	native	formatintellibbid.txt	60	0
 kotlin	wrapper	native	formatstyle.txt	188	0
 kotlin	wrapper	native	from_bid64.txt	152	0
 kotlin	wrapper	native	from_dpd64.txt	10	0
@@ -4676,6 +4688,7 @@ python	wrapper	native	divide.txt	146	0
 python	wrapper	native	fits.txt	33	0
 python	wrapper	native	fma.txt	26	0
 python	wrapper	native	fma2.txt	45	0
+python	wrapper	native	formatintellibbid.txt	60	0
 python	wrapper	native	formatstyle.txt	188	0
 python	wrapper	native	from_bid64.txt	152	0
 python	wrapper	native	from_dpd64.txt	10	0
@@ -5038,6 +5051,7 @@ rust	core	native	divide.txt	146	0
 rust	core	native	fits.txt	33	0
 rust	core	native	fma.txt	26	0
 rust	core	native	fma2.txt	45	0
+rust	core	native	formatintellibbid.txt	60	0
 rust	core	native	formatstyle.txt	188	0
 rust	core	native	from_bid64.txt	152	0
 rust	core	native	from_dpd64.txt	10	0
@@ -5401,6 +5415,7 @@ rust	wrapper	native	divide.txt	146	0
 rust	wrapper	native	fits.txt	33	0
 rust	wrapper	native	fma.txt	26	0
 rust	wrapper	native	fma2.txt	45	0
+rust	wrapper	native	formatintellibbid.txt	60	0
 rust	wrapper	native	formatstyle.txt	188	0
 rust	wrapper	native	from_bid64.txt	152	0
 rust	wrapper	native	from_dpd64.txt	10	0
@@ -5764,6 +5779,7 @@ swift	core	native	divide.txt	146	0
 swift	core	native	fits.txt	33	0
 swift	core	native	fma.txt	26	0
 swift	core	native	fma2.txt	45	0
+swift	core	native	formatintellibbid.txt	60	0
 swift	core	native	formatstyle.txt	188	0
 swift	core	native	from_bid64.txt	152	0
 swift	core	native	from_dpd64.txt	10	0
@@ -6127,6 +6143,7 @@ swift	wrapper	native	divide.txt	146	0
 swift	wrapper	native	fits.txt	33	0
 swift	wrapper	native	fma.txt	26	0
 swift	wrapper	native	fma2.txt	45	0
+swift	wrapper	native	formatintellibbid.txt	60	0
 swift	wrapper	native	formatstyle.txt	188	0
 swift	wrapper	native	from_bid64.txt	152	0
 swift	wrapper	native	from_dpd64.txt	10	0
@@ -6490,6 +6507,7 @@ zig	core	native	divide.txt	146	0
 zig	core	native	fits.txt	33	0
 zig	core	native	fma.txt	26	0
 zig	core	native	fma2.txt	45	0
+zig	core	native	formatintellibbid.txt	60	0
 zig	core	native	formatstyle.txt	188	0
 zig	core	native	from_bid64.txt	152	0
 zig	core	native	from_dpd64.txt	10	0
@@ -6853,6 +6871,7 @@ zig	wrapper	native	divide.txt	146	0
 zig	wrapper	native	fits.txt	33	0
 zig	wrapper	native	fma.txt	26	0
 zig	wrapper	native	fma2.txt	45	0
+zig	wrapper	native	formatintellibbid.txt	60	0
 zig	wrapper	native	formatstyle.txt	188	0
 zig	wrapper	native	from_bid64.txt	152	0
 zig	wrapper	native	from_dpd64.txt	10	0
