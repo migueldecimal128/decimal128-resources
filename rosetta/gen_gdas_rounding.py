@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 MiguelDecimal128
+# SPDX-License-Identifier: MIT
+
 """Generate rosetta/native/gdas_rounding.txt: vectors for the two GDAS rounding
 modes, round-up (AWAY_FROM_ZERO) and round-05up (05_UP).
 

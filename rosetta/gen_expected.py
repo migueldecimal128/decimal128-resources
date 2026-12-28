@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 MiguelDecimal128
+# SPDX-License-Identifier: MIT
+
 """Generate rosetta/expected.tsv: the exact Rosetta counts every port must see.
 
 decimal128-workorder RosettaHarnessAlignmentWorkOrder.md §4.5. One row per

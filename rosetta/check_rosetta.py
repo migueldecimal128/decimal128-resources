@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 MiguelDecimal128
+# SPDX-License-Identifier: MIT
+
 """Check the shared Rosetta data in rosetta/ against the corpora (run by CI).
 
 decimal128-workorder RosettaHarnessAlignmentWorkOrder.md R-6 (and, for the

@@ -134,7 +134,21 @@ so no authentication is required in CI.
 
 ## Provenance & licensing
 
-These are publicly distributed reference/test data:
+This repository has no single license: it holds the project's own files and
+third-party corpora and papers side by side.
+
+- **The project's own files** are licensed under the [MIT License](LICENSES/MIT.txt),
+  copyright 2026 MiguelDecimal128: the Rosetta scripts and data that drive the
+  ports (`rosetta/*.py`, `*.map`, `*.skip`, `*.index`, `*.exclude`,
+  `files.index`, `expected.tsv`, `digests.*`, `rosetta/native/`,
+  `rosetta/golden/`), `d48/`, `swept/`, `text_bid_dpd/`, the `*.expected` files
+  in `telco/`, and the Git and CI files. The scripts also carry SPDX headers.
+- **Third-party files** keep their upstream notices and terms (the few changes made to them are
+  noted below and in their folders):
+  `rosetta/cairo/`, `rosetta/dectest/`, `rosetta/fptest/`, `rosetta/intel/`
+  (with Intel's `LICENSE` and `eula.txt`), the telco inputs in `telco/`, and the
+  papers and documents in `publications/`, which belong to their authors and
+  publishers. Their sources:
 
 - **telco** — Mike Cowlishaw's telco benchmark and specification
   (`speleotrove.com/decimal/telco.html`, `telcoSpec.html`). Input files are

@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 MiguelDecimal128
+# SPDX-License-Identifier: MIT
+
 """Generates native/transcendental_exp2_log2_hypot_rsqrt_powr.txt: exp2, exp2m1, log2, rSqrt,
 hypot and powr (IEEE 754-2019 9.2) in all five rounding directions, from Python decimal alone.
 
