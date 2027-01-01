@@ -87,13 +87,16 @@ integer():
 
 | arity | ops | call |
 |---|---|---|
-| unary | sqrt, rSqrt, exp, exp2, exp10, expm1, exp2m1, exp10m1, log, log2, logp1, log10, log10p1, log2p1 | `op(x, mode, ctx)` |
-| binary | add, subtract, multiply, divide, pow, powr, hypot, quantize | `op(x, y, mode, ctx)` |
+| unary | sqrt, rSqrt, exp, exp2, exp10, expm1, exp2m1, exp10m1, log, log2, logp1, log10, log10p1, log2p1, sinh, cosh, tanh, asinh, acosh, atanh, sin, cos, tan, asin, acos, atan, sinPi, cosPi, tanPi, asinPi, acosPi, atanPi | `op(x, mode, ctx)` |
+| binary | add, subtract, multiply, divide, pow, powr, hypot, quantize, atan2, atan2Pi | `op(x, y, mode, ctx)` |
 | ternary | fma | `op(x, y, z, mode, ctx)` |
 | integer | compound, pown, rootn | `op(x, n, mode, ctx)` |
 
 For each call, operands are drawn in argument order: `x`, then `y`, then `z`,
 then `n`.
+
+The first operand drawn is the first argument of the call. For `atan2` and
+`atan2Pi`, whose signature is `(y, x)`, that is `y`.
 
 ## Digest
 
